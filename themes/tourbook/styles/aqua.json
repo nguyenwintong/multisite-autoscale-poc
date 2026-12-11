@@ -1,0 +1,46 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Aqua",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#f5fcfd"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#0c2a30"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#007f8f"
+				},
+				{
+					"slug": "primary-dark",
+					"name": "Primary dark",
+					"color": "#005d6b"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#ff7043"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#e0f4f6"
+				},
+				{
+					"slug": "white",
+					"name": "White",
+					"color": "#ffffff"
+				}
+			]
+		}
+	}
+}

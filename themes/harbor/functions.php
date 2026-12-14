@@ -28,6 +28,23 @@ add_action(
 	}
 );
 
+/**
+ * Tourbook favicon. Skipped when a Site Icon is set in wp-admin, so that one wins.
+ */
+add_action(
+	'wp_head',
+	function () {
+		if ( has_site_icon() ) {
+			return;
+		}
+		$ver = rawurlencode( wp_get_theme()->get( 'Version' ) );
+		printf( '<link rel="icon" href="%s" type="image/svg+xml">' . "\n", esc_url( get_theme_file_uri( 'assets/icons/favicon.svg' ) . '?ver=' . $ver ) );
+		printf( '<link rel="icon" href="%s" sizes="32x32" type="image/png">' . "\n", esc_url( get_theme_file_uri( 'assets/icons/favicon-32.png' ) . '?ver=' . $ver ) );
+		printf( '<link rel="apple-touch-icon" href="%s">' . "\n", esc_url( get_theme_file_uri( 'assets/icons/apple-touch-icon.png' ) . '?ver=' . $ver ) );
+	},
+	5
+);
+
 add_action(
 	'init',
 	function () {

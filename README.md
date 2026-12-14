@@ -11,6 +11,7 @@ Everything is fictional: brands, addresses, phone numbers, prices and reviews ar
 | Path | Purpose |
 |---|---|
 | `themes/tourbook/` | Block theme shared by every subsite. |
+| `themes/harbor/` | Block theme for the main site only: a network landing page with a live, searchable directory of every subsite. |
 | `plugins/tourbook-core/` | `tour` post type, tour meta fields and the demo booking form. |
 | `config/config.php`, `composer.json`, `mu-plugins/`, `.github/` | Layout files from the [WP Engine Pipelines site template](https://github.com/wpengine/pipelines-site-template), kept as the template ships them. |
 
@@ -21,6 +22,13 @@ Everything is fictional: brands, addresses, phone numbers, prices and reviews ar
 - One block theme for all 100 sites. Layout and content come from page content and per-site template parts, so every site looks different without a child theme.
 - 11 colour variations in `themes/tourbook/styles/` (green, forest, teal, gold, red, sunset, slate, blue, aqua, purple, navy). Each site picks one through its global styles.
 - System fonts and static CSS only. Nothing is written to disk at runtime, which Autoscale's read-only code filesystem requires.
+
+### Theme: `harbor` (main site)
+
+- Network home page: hero, platform overview, a searchable directory of every subsite, and the deploy workflow.
+- The directory reads each subsite's name, tagline, front-page image and first tour location, and caches it in a site transient for 12 hours. The cache clears when a site is added, deleted, or renamed.
+- Uses Manrope (SIL OFL, copied from `ipsum`). Static CSS and one small script for search; nothing is written to disk.
+- Activate once: Network Admin > Themes > Network Enable "Harbor", then on the main site Appearance > Themes > Activate.
 
 ### Plugin: `tourbook-core`
 

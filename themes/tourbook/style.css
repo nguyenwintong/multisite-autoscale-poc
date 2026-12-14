@@ -1,7 +1,7 @@
 /*
 Theme Name: Tourbook
 Description: Block theme for fictional tour and experience operators, used to populate an Autoscale Multisite proof of concept. Four homepage layouts (park, multi-location operator, water, charter) share one set of components.
-Version: 1.0
+Version: 1.0.1
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -9,8 +9,9 @@ Text Domain: tourbook
 */
 
 /* Header & announcement */
-.tb-announce { text-align: center; font-size: .85rem; font-weight: 600; letter-spacing: .04em; padding: .5rem 1rem; background: var(--wp--preset--color--accent); color: var(--wp--preset--color--contrast); }
+.tb-announce { text-align: center; font-size: .85rem; font-weight: 600; letter-spacing: .04em; padding: .5rem 1rem; background: var(--wp--preset--color--primary); color: var(--wp--preset--color--base); }
 .tb-announce p { margin: 0; }
+.tb-announce a { color: inherit; }
 .tb-header { background: var(--wp--preset--color--base); border-bottom: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 12%, transparent); position: relative; z-index: 5; }
 .tb-header .wp-block-site-title a { text-decoration: none; color: var(--wp--preset--color--contrast); font-family: var(--wp--preset--font-family--display); text-transform: uppercase; letter-spacing: .04em; }
 .tb-header .wp-block-site-logo img { max-height: 56px; width: auto; }

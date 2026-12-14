@@ -21,7 +21,7 @@ Text Domain: tourbook
 /* Hero */
 .tb-hero.wp-block-cover { min-height: min(78vh, 680px); }
 .tb-hero .wp-block-cover__inner-container { max-width: 1200px; width: 100%; }
-.tb-hero h1 { color: #fff; text-transform: uppercase; margin: 0; text-shadow: 0 2px 24px rgba(0,0,0,.35); }
+.tb-hero h1 { color: #fff; text-transform: uppercase; margin: 0; text-shadow: 0 2px 24px rgba(0,0,0,.35); font-size: 6.5rem; }
 .tb-hero p { color: #fff; }
 .tb-eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: .85rem; font-weight: 700; color: var(--wp--preset--color--accent) !important; }
 .tb-badge-pill { display: inline-block; background: var(--wp--preset--color--accent); color: var(--wp--preset--color--contrast); font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .25rem .7rem; border-radius: 999px; margin: 0; }

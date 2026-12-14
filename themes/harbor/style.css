@@ -1,7 +1,7 @@
 /*
 Theme Name: Harbor
 Description: Network home for the Tourbook multisite demo. A landing page and live directory of every subsite. Static CSS only; nothing is written to disk at runtime.
-Version: 1.0.3
+Version: 1.0.4
 Requires at least: 6.5
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -74,7 +74,7 @@ a { text-underline-offset: .15em; }
 .hb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 22px; }
 .hb-site { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--wp--preset--color--line); border-radius: var(--hb-radius); overflow: hidden; text-decoration: none; color: inherit; box-shadow: var(--hb-shadow); transition: transform .18s ease, box-shadow .18s ease; }
 .hb-site:hover { transform: translateY(-3px); box-shadow: var(--hb-shadow-hover); }
-.hb-site-img { aspect-ratio: 3 / 2; background: var(--wp--preset--color--surface); }
+.hb-site-img { aspect-ratio: 3 / 2; overflow: hidden; background: var(--wp--preset--color--surface); }
 .hb-site-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .hb-site-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .hb-site-name { font-weight: 800; font-size: 1.05rem; letter-spacing: -.01em; color: var(--wp--preset--color--contrast); margin: 0; }
